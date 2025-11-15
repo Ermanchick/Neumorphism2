@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<!-- Объявление типа документа и языка страницы -->
+<html lang="en">
+  <head>
+    <!-- Заголовок страницы (отображается во вкладке браузера) -->
+    <title>Neumorphic Design</title>
+    
+    <!-- Кодировка символов (обязательно для правильного отображения текста) -->
+    <meta charset="UTF-8" />
+    
+    <!-- Viewport для адаптивности на мобильных устройствах -->
+    <meta name="viewport" content="width=device-width" />
+    
+    <!-- Подключение внешнего файла стилей -->
+    <link rel="stylesheet" href="styles.css" />
+    
+    <!-- Подключение JavaScript файла как модуля -->
+    <script type="module" src="script.js"></script>
+  </head>
+  
+  <body>
+    <!-- Основной контейнер для центрирования содержимого -->
+    <div class="container">
+      
+      <!-- Сетка для расположения кнопок -->
+      <div class="buttons-grid">
+        
+        <!-- Первая кнопка с основным стилем -->
+        <button class="deep-button primary">
+          <!-- Текст кнопки -->
+          <span class="btn-text">Click Me</span>
+          <!-- Элемент для свечения/анимации (в будущем можно анимировать через CSS) -->
+          <div class="btn-glow"></div>
+        </button>
+        
+        <!-- Вторая кнопка с дополнительным стилем -->
+        <button class="deep-button secondary">
+          <span class="btn-text">Press Here</span>
+          <div class="btn-glow"></div>
+        </button>
+        
+        <!-- Третья кнопка с акцентным стилем -->
+        <button class="deep-button accent">
+          <span class="btn-text">Action</span>
+          <div class="btn-glow"></div>
+        </button>
+        
+        <!-- Четвертая кнопка со стилем успеха -->
+        <button class="deep-button success">
+          <span class="btn-text">Success</span>
+          <div class="btn-glow"></div>
+        </button>
+        
+      </div> <!-- Конец buttons-grid -->
+      
+    </div> <!-- Конец container -->
+    
+  </body>
+</html>
